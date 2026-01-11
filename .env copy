@@ -1,0 +1,20 @@
+# Server
+PORT=3000
+
+# PostgreSQL
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_DB=betting_aggregator
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres
+
+# Redis
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# Polymarket (use mock server for development)
+POLYMARKET_API_URL=http://localhost:3001
+POLYMARKET_WS_URL=ws://localhost:3001
+
+# Logging
+LOG_LEVEL=info
